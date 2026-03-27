@@ -68,7 +68,7 @@ const Auth = () => {
 
         toast({
           title: "¡Cuenta creada!",
-          description: "Bienvenida a Chat Sofía 24/7",
+          description: "Bienvenida a Chat Dra. Paola 24/7",
         });
         navigate("/");
       }
@@ -87,15 +87,15 @@ const Auth = () => {
     <div className="min-h-screen bg-background flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-2">
-            💕 Chat Sofía 24/7
+          <h1 className="text-3xl md:text-4xl font-bold text-[#1a1a2e] mb-2">
+            💕 Chat Dra. Paola 24/7
           </h1>
-          <p className="text-muted-foreground">
-            Mentoría del Amor Eterno™
+          <p className="text-[#9b3fad]">
+            Mentoría Límbica Privada™
           </p>
         </div>
 
-        <div className="bg-card border border-border rounded-2xl p-6 md:p-8">
+        <div className="bg-white border border-primary/10 rounded-2xl p-6 md:p-8">
           <div className="flex gap-2 mb-6">
             <Button
               type="button"

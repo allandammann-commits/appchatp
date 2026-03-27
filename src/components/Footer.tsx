@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="text-center space-y-6">
           <h3 className="text-xl font-semibold text-foreground">
-            Chat Sofía 24/7 + Mentoría del Amor Eterno™
+            Chat Dra. Paola 24/7 + Mentoría Límbica Privada™
           </h3>
 
           <div className="bg-card/50 border border-border rounded-lg p-6 max-w-3xl mx-auto">
@@ -29,7 +29,7 @@ const Footer = () => {
           </div>
 
           <p className="text-xs text-foreground-secondary">
-            © 2024 Mentoría del Amor Eterno. Todos los derechos reservados.
+            © 2024 Mentoría Límbica Privada. Todos los derechos reservados.
           </p>
         </div>
       </div>

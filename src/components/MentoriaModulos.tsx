@@ -36,7 +36,7 @@ const MentoriaModulos = () => {
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="text-center mb-12 space-y-3">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">
-            📖 Tu camino en la Mentoría del Amor Eterno™
+            📖 Tu camino en la Mentoría Límbica Privada™
           </h2>
           <p className="text-foreground-secondary max-w-3xl mx-auto leading-relaxed">
             Estos son los 4 pasos que te ayudarán a dejar de actuar desde el miedo, la ansiedad y el desespero... y empezar a actuar desde tu poder, tu calma y tu magnetismo natural.

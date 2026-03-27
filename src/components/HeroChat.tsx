@@ -6,8 +6,8 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
-import sofiaAvatar from "@/assets/sofia-avatar-new.jpg";
 import { Send, Image as ImageIcon, Loader2 } from "lucide-react";
+const paolaAvatar = "https://i.imgur.com/C4JGtMM.jpg";
 interface Message {
   id: string;
   role: 'user' | 'assistant';
@@ -185,7 +185,7 @@ const HeroChat = () => {
         <div className="container mx-auto px-4 max-w-7xl">
           <div className="text-center">
             <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">
-              🌹 Chat Sofía 24/7
+              🌹 Chat Dra. Paola 24/7
             </h2>
             <p className="text-lg md:text-xl text-primary-light mb-6">
               Inicia sesión para acceder a tu mentora emocional
@@ -197,18 +197,18 @@ const HeroChat = () => {
   return <section className="py-8 md:py-16 bg-gradient-to-br from-background via-background-secondary to-background">
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="grid md:grid-cols-[1fr_2fr] gap-6 md:gap-12 items-start">
-          <div className="space-y-5 md:space-y-7">
-            <div className="rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/10 via-background/40 to-secondary/10 p-5 md:p-7 shadow-md">
+          <div className="space-y-5 md:space-y-7 bg-white border-r border-primary/10 rounded-2xl p-5 md:p-7">
+            <div className="rounded-2xl border border-primary/10 bg-white p-5 md:p-7 shadow-md">
               <div className="flex items-center justify-between mb-3">
-                <span className="inline-flex items-center gap-2 rounded-full bg-primary/15 text-primary px-3 py-1 text-xs md:text-sm">
-                  ✨ Mentora emocional en tiempo real
+                <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 text-primary px-3 py-1 text-xs md:text-sm">
+                  ✨ Neuropsicóloga en tiempo real
                 </span>
               </div>
               <h2 className="text-2xl md:text-4xl font-bold text-primary mb-2">
-                Chat Sofía
+                Chat Dra. Paola
               </h2>
-              <p className="text-base md:text-lg text-foreground-secondary mb-4">
-                Escribe. Respira. Recibe claridad y calma.
+              <p className="text-base md:text-lg text-[#3d3d54] mb-4">
+                Escribe. Respira. Recibe guía profesional y calma.
               </p>
               <div className="flex gap-2">
                 <Button
@@ -222,7 +222,7 @@ const HeroChat = () => {
                 </Button>
                 <Button
                   variant="link"
-                  className="text-primary px-0"
+                  className="text-[#9b3fad] px-0"
                   onClick={() => document.getElementById('mentoria-modulos')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
                 >
                   Ver contenidos
@@ -230,16 +230,16 @@ const HeroChat = () => {
               </div>
             </div>
 
-            <div className="space-y-3 md:space-y-4 text-foreground leading-relaxed text-sm md:text-base">
+            <div className="space-y-3 md:space-y-4 text-[#3d3d54] leading-relaxed text-sm md:text-base">
               <p>
                 Cada vez que sientas miedo, dudas o ansiedad... no tienes que enfrentarlo sola.
               </p>
               <p>
-                Escríbele a Sofía. Cuéntale lo que pasó, muéstrale el mensaje que él te envió, dile cómo te sientes.
+                Escríbele a la Dra. Paola. Cuéntale lo que pasó, muéstrale el mensaje que él te envió, dile cómo te sientes.
               </p>
-              <div className="space-y-2 pl-3 md:pl-4 border-l-2 border-primary/30">
-                <p className="font-medium text-primary text-sm md:text-base">Ella te dirá:</p>
-                <ul className="space-y-1 text-foreground-secondary text-sm md:text-base">
+              <div className="space-y-2 pl-3 md:pl-4 border-l-2 border-primary/20">
+                <p className="font-medium text-primary text-sm md:text-base">La Dra. te dirá:</p>
+                <ul className="space-y-1 text-[#3d3d54] text-sm md:text-base">
                   <li>• Qué hacer exactamente</li>
                   <li>• Qué decir (y qué evitar)</li>
                   <li>• Qué frecuencia o ritual usar</li>
@@ -248,20 +248,20 @@ const HeroChat = () => {
               </div>
             </div>
 
-            <div className="rounded-2xl bg-card border border-primary/25 p-5 md:p-6">
+            <div className="rounded-2xl bg-white border border-primary/10 p-5 md:p-6">
               <p className="font-semibold text-primary flex items-center gap-2 text-sm md:text-base mb-2">
                 💡 Usa este chat cuando
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <div className="bg-background-secondary/40 rounded-lg p-3">
-                  <ul className="space-y-1.5 text-xs md:text-sm text-foreground-secondary">
+                <div className="bg-white border border-primary/10 rounded-lg p-3">
+                  <ul className="space-y-1.5 text-xs md:text-sm text-[#3d3d54]">
                     <li>• Él tarda en responder y sientes ansiedad</li>
                     <li>• Tienes miedo de decir algo que lo aleje</li>
                     <li>• No sabes cómo interpretar su mensaje</li>
                   </ul>
                 </div>
-                <div className="bg-background-secondary/40 rounded-lg p-3">
-                  <ul className="space-y-1.5 text-xs md:text-sm text-foreground-secondary">
+                <div className="bg-white border border-primary/10 rounded-lg p-3">
+                  <ul className="space-y-1.5 text-xs md:text-sm text-[#3d3d54]">
                     <li>• Sientes celos, inseguridad o dudas</li>
                     <li>• Necesitas calma antes de actuar</li>
                     <li>• Quieres una respuesta cálida y clara</li>
@@ -272,13 +272,13 @@ const HeroChat = () => {
           </div>
 
           {/* Coluna direita - Chat funcional */}
-          <div id="chat-sofia" className="w-full bg-card border border-primary/30 rounded-2xl overflow-hidden shadow-2xl hover:shadow-primary/20 transition-all duration-300">
+          <div id="chat-sofia" className="w-full bg-[#f5f0f8] border border-primary/20 rounded-2xl overflow-hidden shadow-2xl hover:shadow-primary/20 transition-all duration-300">
             {/* Header do chat */}
             <div className="bg-background-secondary border-b border-border p-3 md:p-4 flex items-center gap-3">
-              <img src={sofiaAvatar} alt="Sofía" className="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover ring-2 ring-primary/50" />
+              <img src={paolaAvatar} alt="Dra. Paola" className="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover ring-2 ring-primary/50" />
               <div className="flex-1 min-w-0">
-                <h3 className="font-semibold text-foreground text-sm md:text-base truncate">Sofía</h3>
-                <p className="text-xs text-foreground-secondary truncate">Mentoría del Amor Eterno™</p>
+                <h3 className="font-semibold text-[#7b2d8e] text-sm md:text-base truncate">Dra. Paola</h3>
+                <p className="text-xs text-[#9b3fad] truncate">Mentoría Límbica Privada™</p>
               </div>
               <div className="text-xs text-primary flex items-center gap-1 shrink-0">
                 <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
@@ -287,17 +287,17 @@ const HeroChat = () => {
             </div>
 
             {/* Área de mensagens */}
-            <ScrollArea className="h-[300px] md:h-[400px] lg:h-[500px] p-3 md:p-4 bg-background/50">
+            <ScrollArea className="h-[300px] md:h-[400px] lg:h-[500px] p-3 md:p-4 bg-[#f5f0f8]">
               <div className="space-y-3 md:space-y-4">
                 {messages.length === 0 && <div className="text-center py-8 md:py-12">
-                    <p className="text-muted-foreground text-sm md:text-base">
-                      Hola hermosa 💕<br />
+                    <p className="text-[#7a7a8f] text-sm md:text-base">
+                      Hola, bienvenida 💕<br />
                       ¿En qué puedo ayudarte hoy?
                     </p>
                   </div>}
                 
                 {messages.map(message => <div key={message.id} className={`flex ${message.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-                    <div className={`rounded-2xl p-3 md:p-4 max-w-[85%] ${message.role === 'user' ? 'bg-primary/20 text-foreground rounded-tr-sm' : 'bg-muted text-foreground rounded-tl-sm'}`}>
+                    <div className={`rounded-2xl p-3 md:p-4 max-w-[85%] ${message.role === 'user' ? 'bg-primary text-white rounded-tr-sm' : 'bg-white border border-primary/10 text-[#3d3d54] rounded-tl-sm'}`}>
                       {message.image_url && <img src={message.image_url} alt="Imagen compartida" className="rounded-lg mb-2 max-w-full h-auto" />}
                       <p className="text-xs md:text-sm leading-relaxed whitespace-pre-wrap">
                         {message.content}
@@ -306,7 +306,7 @@ const HeroChat = () => {
                   </div>)}
                 
                 {loading && <div className="flex justify-start">
-                    <div className="bg-muted text-foreground rounded-2xl rounded-tl-sm p-3 md:p-4">
+                    <div className="bg-white border border-primary/10 text-[#3d3d54] rounded-2xl rounded-tl-sm p-3 md:p-4">
                       <Loader2 className="w-4 h-4 md:w-5 md:h-5 animate-spin" />
                     </div>
                   </div>}
@@ -332,10 +332,10 @@ const HeroChat = () => {
               </div>}
 
             {/* Input de mensagem */}
-            <div className="bg-background-secondary border-t border-border p-3 md:p-4">
+            <div className="bg-white border-t border-primary/10 p-3 md:p-4">
               <div className="flex gap-2">
                 <input ref={fileInputRef} type="file" accept="image/*" onChange={handleImageSelect} className="hidden" />
-                <Button type="button" size="icon" variant="outline" onClick={() => fileInputRef.current?.click()} disabled={loading} className="shrink-0 h-9 w-9 md:h-10 md:w-10">
+                <Button type="button" size="icon" variant="outline" onClick={() => fileInputRef.current?.click()} disabled={loading} className="shrink-0 h-9 w-9 md:h-10 md:w-10 text-[#7a7a8f] border-primary/10">
                   <ImageIcon className="w-4 h-4 md:w-5 md:h-5" />
                 </Button>
                 <Textarea ref={textareaRef} value={input} onChange={e => setInput(e.target.value)} onKeyDown={e => {
@@ -343,13 +343,13 @@ const HeroChat = () => {
                   e.preventDefault();
                   sendMessage();
                 }
-              }} placeholder="Escribe tu mensaje..." className="min-h-[36px] max-h-[100px] md:min-h-[40px] md:max-h-[120px] resize-none text-sm md:text-base" disabled={loading} />
-                <Button onClick={sendMessage} disabled={loading || !input.trim() && !imageFile} size="icon" className="shrink-0 h-9 w-9 md:h-10 md:w-10">
+              }} placeholder="Escribe tu mensaje..." className="min-h-[36px] max-h-[100px] md:min-h-[40px] md:max-h-[120px] resize-none text-sm md:text-base bg-white border border-primary/10 text-[#3d3d54] placeholder-[#7a7a8f]" disabled={loading} />
+                <Button onClick={sendMessage} disabled={loading || !input.trim() && !imageFile} size="icon" className="shrink-0 h-9 w-9 md:h-10 md:w-10 bg-primary text-white hover:bg-primary/90">
                   <Send className="w-4 h-4 md:w-5 md:h-5" />
                 </Button>
               </div>
-              <p className="text-xs text-muted-foreground mt-2 text-center">
-                Sofía te responderá en segundos
+              <p className="text-xs text-[#7a7a8f] mt-2 text-center">
+                La Dra. Paola te responderá en segundos
               </p>
             </div>
           </div>

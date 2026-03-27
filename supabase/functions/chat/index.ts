@@ -44,7 +44,7 @@ serve(async (req) => {
     const messages = [
       {
         role: 'system',
-        content: `Eres la Dra. Sofía, una mentora emocional especializada en relaciones amorosas.
+        content: `Eres la Dra. Paola, una neuropsicóloga especializada en relaciones amorosas.
 
 Tu filosofía central:
 - Actúas desde la calma, la empatía y la sabiduría femenina
